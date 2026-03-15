@@ -2,8 +2,7 @@
 
 ### Data Analyst | Python · SQL · Power BI · Tableau | Open to Remote Roles
 
-📍 Based in India | Open to Remote (US · AU · CA)  
-🎓 Master of Information Systems — CQUniversity, Australia (GPA: 4.5)  
+📍 Based in India | Open to Remote (US · AU · CA)   
 💼 Ex-Data Analyst @ QPI International LLP  
 📬 patelnirali448@gmail.com  
 
