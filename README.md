@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Nirali Patel 👋
 
-<!--
-**NiraliPatel10/NiraliPatel10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Python · SQL · Power BI · Tableau | Open to Remote Roles
 
-Here are some ideas to get you started:
+📍 Based in India | Open to Remote (US · AU · CA)  
+🎓 Master of Information Systems — CQUniversity, Australia (GPA: 4.5)  
+💼 Ex-Data Analyst @ QPI International LLP  
+📬 patelnirali448@gmail.com  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ My Tech Stack
+
+**Languages & Tools:**  
+Python · SQL (Oracle, MySQL) · Power BI · Tableau · Excel · Jupyter · Git
+
+**Python Libraries:**  
+Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn
+
+---
+
+## 📌 My Projects
+
+| Project | Description | Tools |
+|---------|-------------|-------|
+| [Sales Analytics](your-link-here) | Supermarket sales analysis with visualisations | Python, Pandas, Seaborn |
+| [Customer Churn Predictor](your-link-here) | ML model to predict customer churn | Scikit-learn, Pandas |
+| [SQL Case Study](your-link-here) | E-commerce analytics with window functions | PostgreSQL, Jupyter |
+
+---
+
+## 📜 Certifications
+
+- ✅ Data Analysis (Excel, SQL, Power BI, Tableau) — Udemy
+- ✅ Google Data Analytics — Coursera *(in progress)*
+- ✅ Prompt Engineering & AI Agents — LinkedIn Learning
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](YOUR-LINKEDIN-URL)
+[![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:patelnirali448@gmail.com)
+
+---
+
+⚡ *I turn messy data into decisions that move businesses forward.*
