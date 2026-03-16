@@ -38,7 +38,7 @@ Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](www.linkedin.com/in/nirali-patel-4a7298209)](www.linkedin.com/in/nirali-patel-4a7298209)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)]((https://linkedin.com/in/nirali-patel-4a7298209))
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:patelnirali448@gmail.com)
 
 ---
